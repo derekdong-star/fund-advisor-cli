@@ -16,20 +16,20 @@
 | --- | --- | --- |
 | 持有 3 / 暂停 5 / 调整 2 | 计划 5000 元 / 2 只基金 | 1 只候选 / 保留 1 只 |
 | [每日报告](latest/daily.md) | [月度定投计划](latest/dca-plan.md) | [稳定候选池](latest/market-pool.md) |
-| 2 条建议，覆盖 10 个信号 | 优先定投：博时标普500ETF联接A 2599 元 | A股红利：宏利红利先锋混合C |
+| 2 条建议，覆盖 10 个信号 | 优先定投：博时标普500ETF联接A 2583 元 | A股红利：宏利红利先锋混合C |
 
 ## 最新快照
 
-- 运行日期：`2026-12-16`
-- 组合市值：`212045.26`
-- 当日加权涨跌：`-0.18%`
+- 运行日期：`2026-12-17`
+- 组合市值：`211942.17`
+- 当日加权涨跌：`-0.04%`
 - 本月计划定投：`5000`
 - 稳定候选数：`1`
 - 保留候选数：`1`
 
 ## 主题快照
 
-- `A股红利`：宏利红利先锋混合C（评分 8，250日 12.84%，保留 是）
+- `A股红利`：宏利红利先锋混合C（评分 8，250日 11.65%，保留 是）
 
 ## 快速入口
 
@@ -45,15 +45,15 @@
 ## 历史归档
 
 - [浏览归档](archive/README.md)
-- [最新归档目录](archive/2026/12/16/README.md)
-- [最新归档日报](archive/2026/12/16/daily.md)
-- [最新归档稳定候选池](archive/2026/12/16/market-pool.md)
-- [最新归档当前强势基金榜](archive/2026/12/16/momentum-pool.md)
-- [最新归档动量多样本回测](archive/2026/12/16/momentum-sensitivity.md)
-- [最新归档动量参数稳健性](archive/2026/12/16/momentum-parameter-grid.md)
-- [最新归档动量跨阶段稳健性](archive/2026/12/16/momentum-stages.md)
-- [最新归档定投计划](archive/2026/12/16/dca-plan.md)
-- [最新归档策略回测](archive/2026/12/16/backtest.md)
+- [最新归档目录](archive/2026/12/17/README.md)
+- [最新归档日报](archive/2026/12/17/daily.md)
+- [最新归档稳定候选池](archive/2026/12/17/market-pool.md)
+- [最新归档当前强势基金榜](archive/2026/12/17/momentum-pool.md)
+- [最新归档动量多样本回测](archive/2026/12/17/momentum-sensitivity.md)
+- [最新归档动量参数稳健性](archive/2026/12/17/momentum-parameter-grid.md)
+- [最新归档动量跨阶段稳健性](archive/2026/12/17/momentum-stages.md)
+- [最新归档定投计划](archive/2026/12/17/dca-plan.md)
+- [最新归档策略回测](archive/2026/12/17/backtest.md)
 
 ## 方法说明
 
